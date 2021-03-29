@@ -10,5 +10,5 @@ First approach would be to compute the duration when a song is played. This can 
 ### Song IDs
 The `song_id` attribute is an integer, starting with 0 for the first song and simply counting upwards for every new song. If a song is deleted, its id will not be reassigned.
 
-## Song Library
-All songs are stored in the `song_library`. You can search for songs by `id`.
+## Song Buffer
+All songs are stored in the `song_buffer`. You can search for songs by `id` or `path`.
